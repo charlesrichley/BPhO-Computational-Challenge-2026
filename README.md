@@ -72,4 +72,4 @@ Python 3.12, PyVista, NumPy, Matplotlib, Tkinter, colour-science, SciPy, Pygame,
 
 ---
 
-**[Gold Award Certificate](images/certificate.pdf)**
+[Gold Award Certificate](images/certificate.pdf)
