@@ -67,8 +67,8 @@ https://www.youtube.com/watch?v=Boz_FdN7sq8
 </p>
 
 
-## Requirements:
+## Requirements
 Python 3.12, PyVista, NumPy, Matplotlib, Tkinter, colour-science, SciPy, Pygame, Pygame Widgets
 
 ## Award
-[Gold Award](images/certificate.pdf)
+[Gold Award Certificate](images/certificate.pdf)
