@@ -2,7 +2,7 @@
 My submission to the British Physics Olympiad Computational Physics Challenge involving modelling quantum mechanics using Python, which earned a Gold award. Also includes a problem sheet in LaTeX.
 
 
-## Submission Video: 
+## Submission Video
 https://www.youtube.com/watch?v=Boz_FdN7sq8
 
 ## Overview
@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=Boz_FdN7sq8
 - Investigated numerical methods for integrating the Planck Spectrum (including Adaptive Simpson's rule)
 - 3,000 lines of Python code
 
-## Tasks:
+## Tasks
 
 ### Task 1 - Random Walks
 
