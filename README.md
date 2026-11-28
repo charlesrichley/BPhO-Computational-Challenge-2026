@@ -1,5 +1,5 @@
 # BPhO Computational Physics Challenge 2026
-My submission to the British Physics Olympiad Computational Physics Challenge involving modelling quantum mechanics using Python, which earned a [Gold Award](images/certificate.pdf). Also includes a problem sheet in LaTeX.
+My submission to the British Physics Olympiad Computational Physics Challenge involving modelling quantum mechanics using Python, which earned a Gold award. Also includes a problem sheet in LaTeX.
 
 
 ## Submission Video: 
@@ -69,3 +69,6 @@ https://www.youtube.com/watch?v=Boz_FdN7sq8
 
 ## Requirements:
 Python 3.12, PyVista, NumPy, Matplotlib, Tkinter, colour-science, SciPy, Pygame, Pygame Widgets
+
+## Award
+[Gold Award](images/certificate.pdf)
